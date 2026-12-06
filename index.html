@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122640">
+  <meta name="description" content="Yasir Mohammed studies how public policies are implemented and what that means for access to digital public services and social protection.">
+  <title>Yasir Mohammed — Public Policy Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #f5f3ee;
+  --white: #fffcf7;
+  --ink: #132842;
+  --muted: #46576b;
+  --line: #d9dce0;
+  --navy: #122640;
+  --navy-deep: #0c1c31;
+  --warm: #ffd493;
+  --serif: "Instrument Serif", Georgia, serif;
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; line-height: 1.6; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+section[id], article[id], #education { scroll-margin-top: 1.5rem; }
+.shell { width: min(74rem, calc(100% - 6rem)); margin-inline: auto; }
+.skip-link { position: absolute; top: 1rem; left: 1rem; transform: translateY(-200%); background: var(--white); color: var(--ink); padding: .6rem 1rem; z-index: 1; }
+.skip-link:focus { transform: none; }
+
+.site-header, .hero { color: var(--white); background: var(--navy); }
+.header-inner, .site-footer { display: flex; justify-content: space-between; align-items: center; gap: .75rem 2rem; padding-block: 1.15rem; }
+.header-inner { border-bottom: 1px solid #3e5067; }
+.wordmark { display: inline-flex; align-items: center; gap: .75rem; font-weight: 700; text-decoration: none; }
+.monogram { display: grid; place-items: center; width: 2.4rem; aspect-ratio: 1; border: 1px solid #997e59; color: var(--warm); font-family: var(--serif); font-size: 1.3rem; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: .4rem clamp(1rem, 3vw, 2.2rem); }
+.site-header nav a { text-decoration: none; color: #e6eaf0; font-size: .95rem; }
+.site-header nav a:hover, .hero-aside a:hover { text-decoration: underline; }
+
+.hero { background: radial-gradient(ellipse at 85% 32%, #213d5a 0, transparent 65%), var(--navy); }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(15rem, 1fr); align-items: center; gap: clamp(2rem, 7vw, 7rem); padding-block: clamp(3rem, 7.2vw, 7rem); }
+.label { font-size: .875rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.hero-label, .hero-aside .label { color: var(--warm); }
+h1, h2, .publication h3 { font-family: var(--serif); font-weight: 400; }
+h1 { font-size: clamp(3.65rem, 8.6vw, 8.2rem); margin-block: .65rem 1rem; line-height: .91; }
+h1 em { color: var(--warm); }
+h2 { font-size: clamp(2.8rem, 5vw, 4.35rem); line-height: 1.03; }
+.lead { max-width: 34rem; font-size: clamp(1.16rem, 2vw, 1.42rem); line-height: 1.5; color: #e2e8f0; }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem 1.3rem; margin-top: 1.7rem; }
+.button { display: inline-block; border-radius: .35rem; background: var(--warm); color: var(--navy-deep); padding: .7rem 1.1rem; text-decoration: none; font-weight: 700; }
+.button:hover { background: #ffe3b5; }
+.button:focus-visible { outline-color: var(--warm); }
+.hero-link { font-weight: 600; }
+.hero-aside { padding: 1.4rem; border: 1px solid #566b82; background: #10253d; border-radius: .55rem; }
+.hero-aside ul { list-style: none; padding: 0; margin-top: .75rem; }
+.hero-aside li { border-top: 1px solid #42566d; }
+.hero-aside li a { display: block; padding-block: .55rem; font-weight: 600; text-decoration: none; }
+
+.section-inner { padding-block: clamp(3rem, 6.2vw, 5.5rem); }
+.publication-grid, .research-grid { display: grid; gap: 1rem; margin-top: 1.65rem; }
+.publication-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.publication { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; padding: clamp(1.15rem, 3vw, 2rem); border: 1px solid var(--line); border-top: 3px solid #526d86; border-radius: .55rem; background: var(--white); }
+.publication-new { border-top-color: #a06b2d; }
+.publication h3 { font-size: clamp(1.9rem, 3.15vw, 2.8rem); line-height: 1.06; }
+.citation { color: var(--muted); font-size: .95rem; }
+.text-link { font-weight: 700; }
+.publication .text-link { display: inline-block; margin-top: auto; padding-top: .25rem; }
+.presentations { border-top: 1px solid var(--line); }
+.presentation-list { list-style: none; padding: 0; margin-top: 1.6rem; }
+.presentation-list li { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2.3fr); gap: .55rem 2rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.presentation-list li:last-child { border-bottom: 1px solid var(--line); }
+.presentation-list h3 { font-size: 1.2rem; line-height: 1.4; }
+.presentation-list h3 + p { margin-top: .28rem; }
+.presentation-list div p { color: var(--muted); }
+.research { background: #e9edf2; border-block: 1px solid var(--line); }
+.section-lead { max-width: 43rem; margin-top: .85rem; color: var(--muted); font-size: 1.15rem; }
+.research-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.research-grid article { padding: 1.15rem; border-top: 1px solid #9baabb; }
+.research-grid h3 { font-size: 1.12rem; margin-bottom: .4rem; }
+.research-grid p { color: var(--muted); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 1.5rem 3rem; }
+.bio { font-size: 1.1rem; max-width: 44rem; }
+.education-title { margin: 1.75rem 0 .65rem; }
+dl > div { border-top: 1px solid var(--line); padding-block: .8rem; }
+dt { font-weight: 700; }
+dt span { display: inline-block; margin-inline-start: .4rem; color: var(--muted); font-size: .875rem; font-weight: 500; }
+dd { color: var(--muted); }
+.site-footer { border-top: 1px solid var(--line); font-size: .9rem; }
+.site-footer p { font-weight: 700; }
+
+@media (max-width: 55rem) { .shell { width: calc(100% - 3rem); } .hero-inner { gap: 2rem; } }
+@media (max-width: 42rem) {
+  .shell { width: calc(100% - 2rem); }
+  .header-inner { align-items: flex-start; flex-direction: column; }
+  .hero-inner, .split, .publication-grid, .research-grid { grid-template-columns: 1fr; }
+  .presentation-list li { grid-template-columns: 1fr; }
+  .research-grid { gap: .4rem; }
+  .research-grid article { padding-inline: 0; }
+}
+@media (max-width: 24rem) { h1 { font-size: clamp(2.8rem, 14vw, 3.65rem); } }
+
+.manuscripts-title { margin-top: clamp(2.5rem, 5vw, 4rem); }
+@media (max-width: 30rem) {
+  .site-header nav { display: grid; grid-template-columns: repeat(2, auto); }
+  .site-header nav a { padding-block: .3rem; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">YM</span> Yasir Mohammed</a>
+      <nav aria-label="Main navigation">
+        <a href="#publications">Publications</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#research">Research</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="name">
+      <div class="shell hero-inner">
+        <div>
+          <p class="label hero-label">Public policy researcher</p>
+          <h1 id="name">Yasir <em>Mohammed</em></h1>
+          <p class="lead">I study how public institutions decide who can access services and social protection. My recent work compares who has the authority to extend cash assistance in Indonesia and the Philippines when a family reaches the program’s time limit.</p>
+          <div class="actions">
+            <a class="button" href="#publications">Read my publications</a>
+            <a class="hero-link" href="#research">Explore my research</a>
+          </div>
+        </div>
+        <aside class="hero-aside" aria-label="Research interests">
+          <p class="label">Research interests</p>
+          <ul>
+            <li><a href="#implementation">Policy implementation</a></li>
+            <li><a href="#digital">Digital governance</a></li>
+            <li><a href="#social">Social policy</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="publications" class="shell section-inner">
+      <h2>Selected publications</h2>
+      <div class="publication-grid">
+        <article class="publication publication-new">
+          <p class="label"><time datetime="2026-11-25">25 November 2026</time></p>
+          <h3>Administering cash transfer time limits in Indonesia and the Philippines: Authority to continue or end assistance</h3>
+          <p class="citation">Yasir Esam Osman Mohammed<br><cite>Journal Education and Government Wiyata</cite>, 4(4), 2180–2199</p>
+          <p>In the Philippines, a validated welfare assessment can allow eligible families to continue receiving assistance after seven years. Indonesia’s 2026 rules set a five-year limit with exceptions for older recipients and people with disabilities.</p>
+          <a class="text-link" href="https://journal.wiyatapublisher.or.id/index.php/e-gov/article/view/632">Read on the journal website</a>
+        </article>
+        <article class="publication">
+          <p class="label"><time datetime="2026-07-30">30 July 2026</time></p>
+          <h3>Anticipated social remittances: knowledge transfer among Sudanese and Egyptian students in Indonesia</h3>
+          <p class="citation">Yasir Esam Osman Mohammed<br><cite>International Journal of Qualitative Research</cite>, 6(1), 125–135</p>
+          <p>Most students in the study were already sharing knowledge informally, often through WhatsApp. Plans to apply what they had learned after returning home were still at an early stage.</p>
+          <a class="text-link" href="https://doi.org/10.47540/ijqr.v6i1.2898">Read article via DOI</a>
+        </article>
+      </div>
+      <h2 class="manuscripts-title">Manuscripts</h2>
+      <div class="publication-grid">
+        <article class="publication">
+          <p class="label">IJQR</p>
+          <h3>Local Administration of Indonesia’s Digital Social Registry: Evidence Instructions in Eight Public Notices</h3>
+          <p>I examined eight public notices to see what evidence residents are asked to bring when they request a change to their social registry records.</p>
+          <span class="citation" data-article-url="https://example.org/ijqr-manuscript">Article link pending</span>
+        </article>
+        <article class="publication">
+          <p class="label">GRDIS</p>
+          <h3>Digital Governance Assessment and Public Service Use: Evidence from Banyumas Regency, Indonesia</h3>
+          <p>I examined what digital governance scores can tell us about how people use a public information website in Banyumas and what additional records are needed to interpret its use.</p>
+          <span class="citation" data-article-url="https://example.org/grdis-manuscript">Article link pending</span>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="presentations" class="shell section-inner presentations">
+      <h2>Conference presentations</h2>
+      <ul class="presentation-list">
+        <li>
+          <p class="label"><time datetime="2026-02-25">25 February 2026</time> · Speaker</p>
+          <div>
+            <h3>Africa Updates</h3>
+            <p>Event theme: <em>Fractures and Frontiers: Navigating Africa’s Social, Economic, and Political Maze</em></p>
+            <p>Universitas Islam Internasional Indonesia (UIII), Depok</p>
+            <p>Organized by the Faculty of Social Sciences and the Indonesian Institute for Foreign Affairs.</p>
+          </div>
+        </li>
+        <li>
+          <p class="label"><time datetime="2025-12-03">3 December 2025</time> · Presenter</p>
+          <div>
+            <h3>Third Al Ghazali International Conference (AIC)</h3>
+            <p>UNUGHA Cilacap, Indonesia</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="research" class="research">
+      <div class="shell section-inner">
+        <h2>Research</h2>
+        <p class="section-lead">What happens between the way a policy is written and the way people experience it?</p>
+        <div class="research-grid">
+          <article id="implementation">
+            <h3>Policy implementation</h3>
+            <p>How do mandates, agency coordination, and decisions by frontline staff shape what a policy delivers?</p>
+          </article>
+          <article id="digital">
+            <h3>Digital governance</h3>
+            <p>How do public institutions organize digital services, and what determines who can use them?</p>
+          </article>
+          <article id="social">
+            <h3>Social policy</h3>
+            <p>How do local procedures and everyday interactions with public institutions affect people’s access to social protection?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="shell section-inner split about">
+      <h2>About me</h2>
+      <div>
+        <p class="bio">I’m based in Indonesia. Sociology shapes how I think about inequality and how people interact with public institutions. My computer science training helps me understand the systems behind digital public services.</p>
+        <h3 class="label education-title" id="education">Education</h3>
+        <dl>
+          <div><dt>BA in Sociology</dt><dd>Cairo University</dd></div>
+          <div><dt>Associate degree in Computer Science</dt><dd>University of the People</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <p>Yasir Mohammed</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

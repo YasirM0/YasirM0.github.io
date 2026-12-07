@@ -88,7 +88,7 @@ h2 { font-size: clamp(2.8rem, 5vw, 4.35rem); line-height: 1.03; }
 .research-grid p { color: var(--muted); }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 1.5rem 3rem; }
 .bio { font-size: 1.1rem; max-width: 44rem; }
-.education-title { margin: 1.75rem 0 .65rem; }
+.education-list { margin-top: 1.15rem; }
 dl > div { border-top: 1px solid var(--line); padding-block: .8rem; }
 dt { font-weight: 700; }
 dt span { display: inline-block; margin-inline-start: .4rem; color: var(--muted); font-size: .875rem; font-weight: 500; }
@@ -107,10 +107,16 @@ dd { color: var(--muted); }
 }
 @media (max-width: 24rem) { h1 { font-size: clamp(2.8rem, 14vw, 3.65rem); } }
 
-.manuscripts-title { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.forthcoming-title { margin-top: clamp(2.5rem, 5vw, 4rem); }
 @media (max-width: 30rem) {
   .site-header nav { display: grid; grid-template-columns: repeat(2, auto); }
   .site-header nav a { padding-block: .3rem; }
+}
+.hero-contact { display: flex; flex-wrap: wrap; gap: .45rem 1.1rem; margin-top: 1rem; }
+.hero-contact a { overflow-wrap: anywhere; }
+.site-footer { flex-wrap: wrap; }
+@media (min-width: 42.01rem) and (max-width: 55rem) {
+  h1 { font-size: clamp(3.65rem, 7.5vw, 4.5rem); }
 }
 </style>
 </head>
@@ -121,9 +127,9 @@ dd { color: var(--muted); }
       <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">YM</span> Yasir Mohammed</a>
       <nav aria-label="Main navigation">
         <a href="#publications">Publications</a>
-        <a href="#presentations">Presentations</a>
         <a href="#research">Research</a>
-        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#presentations">Presentations</a>
       </nav>
     </div>
   </header>
@@ -133,11 +139,15 @@ dd { color: var(--muted); }
         <div>
           <p class="label hero-label">Public policy researcher</p>
           <h1 id="name">Yasir <em>Mohammed</em></h1>
-          <p class="lead">I study how public institutions decide who can access services and social protection. My recent work compares who has the authority to extend cash assistance in Indonesia and the Philippines when a family reaches the program’s time limit.</p>
+          <p class="lead">I study how public agencies put policy into practice and how their decisions shape access to digital public services and social protection. In one recent study, I compare who can extend cash assistance when families reach a program’s time limit in Indonesia and the Philippines.</p>
           <div class="actions">
-            <a class="button" href="#publications">Read my publications</a>
-            <a class="hero-link" href="#research">Explore my research</a>
+            <a class="button" href="Yasir-Mohammed-CV.pdf" download>Download CV (PDF)</a>
+            <a class="hero-link" href="#publications">View publications</a>
           </div>
+          <p class="hero-contact">
+            <a href="mailto:yassiresam567@gmail.com">Email</a>
+            <a href="https://orcid.org/0009-0008-8299-7081">ORCID profile</a>
+          </p>
         </div>
         <aside class="hero-aside" aria-label="Research interests">
           <p class="label">Research interests</p>
@@ -153,7 +163,7 @@ dd { color: var(--muted); }
     <section id="publications" class="shell section-inner">
       <h2>Selected publications</h2>
       <div class="publication-grid">
-        <article class="publication publication-new">
+        <article class="publication publication-new" id="cash-transfers">
           <p class="label"><time datetime="2026-11-25">25 November 2026</time></p>
           <h3>Administering cash transfer time limits in Indonesia and the Philippines: Authority to continue or end assistance</h3>
           <p class="citation">Yasir Esam Osman Mohammed<br><cite>Journal Education and Government Wiyata</cite>, 4(4), 2180–2199</p>
@@ -170,22 +180,53 @@ dd { color: var(--muted); }
       </div>
       <h2 class="manuscripts-title">Manuscripts</h2>
       <div class="publication-grid">
-        <article class="publication">
-          <p class="label">IJQR</p>
+        <article class="publication" id="digital-social-registry">
+          <p class="label">In press</p>
           <h3>Local Administration of Indonesia’s Digital Social Registry: Evidence Instructions in Eight Public Notices</h3>
-          <p>I examined eight public notices to see what evidence residents are asked to bring when they request a change to their social registry records.</p>
-          <span class="citation" data-article-url="https://example.org/ijqr-manuscript">Article link pending</span>
+          <p class="citation"><cite>International Journal of Qualitative Research</cite></p>
+          <p>I compared eight local notices on updating household records. Some gave residents specific instructions for sending evidence by WhatsApp, while another listed the documents without identifying which office would receive them.</p>
         </article>
-        <article class="publication">
-          <p class="label">GRDIS</p>
+        <article class="publication" id="banyumas">
+          <p class="label">In press</p>
           <h3>Digital Governance Assessment and Public Service Use: Evidence from Banyumas Regency, Indonesia</h3>
-          <p>I examined what digital governance scores can tell us about how people use a public information website in Banyumas and what additional records are needed to interpret its use.</p>
-          <span class="citation" data-article-url="https://example.org/grdis-manuscript">Article link pending</span>
+          <p class="citation"><cite>Golden Ratio of Data in Summary</cite></p>
+          <p>I compared a published digital governance score with records of formal information requests in Banyumas. The study explains what each measure captures and what evidence is needed to assess how residents use the service.</p>
         </article>
       </div>
     </section>
 
 
+    <section id="research" class="research">
+      <div class="shell section-inner">
+        <h2>Research</h2>
+        <p class="section-lead">What happens between the way a policy is written and the way people experience it?</p>
+        <div class="research-grid">
+          <article id="implementation">
+            <h3>Policy implementation</h3>
+            <p>Who is authorized to extend cash assistance when a family reaches the program’s time limit? <a href="#cash-transfers">Read the Indonesia–Philippines comparison</a>.</p>
+          </article>
+          <article id="digital">
+            <h3>Digital governance</h3>
+            <p>What can digital government scores tell us about how residents use a specific service? <a href="#banyumas">See the Banyumas case study</a>.</p>
+          </article>
+          <article id="social">
+            <h3>Social policy</h3>
+            <p>What evidence do residents need to update a household record? <a href="#digital-social-registry">See the study of Indonesia’s social registry</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="shell section-inner split">
+      <h2>Education</h2>
+      <div>
+        <p class="bio">I’m based in Indonesia. Sociology shapes how I think about inequality and how people interact with public institutions. My computer science training helps me understand the systems behind digital public services.</p>
+        <dl class="education-list">
+          <div><dt>BA in Sociology</dt><dd>Cairo University, Egypt · 2023</dd></div>
+          <div><dt>Associate degree in Computer Science</dt><dd>University of the People</dd></div>
+        </dl>
+      </div>
+    </section>
     <section id="presentations" class="shell section-inner presentations">
       <h2>Conference presentations</h2>
       <ul class="presentation-list">
@@ -193,9 +234,7 @@ dd { color: var(--muted); }
           <p class="label"><time datetime="2026-02-25">25 February 2026</time> · Speaker</p>
           <div>
             <h3>Africa Updates</h3>
-            <p>Event theme: <em>Fractures and Frontiers: Navigating Africa’s Social, Economic, and Political Maze</em></p>
             <p>Universitas Islam Internasional Indonesia (UIII), Depok</p>
-            <p>Organized by the Faculty of Social Sciences and the Indonesian Institute for Foreign Affairs.</p>
           </div>
         </li>
         <li>
@@ -207,42 +246,10 @@ dd { color: var(--muted); }
         </li>
       </ul>
     </section>
-
-    <section id="research" class="research">
-      <div class="shell section-inner">
-        <h2>Research</h2>
-        <p class="section-lead">What happens between the way a policy is written and the way people experience it?</p>
-        <div class="research-grid">
-          <article id="implementation">
-            <h3>Policy implementation</h3>
-            <p>How do mandates, agency coordination, and decisions by frontline staff shape what a policy delivers?</p>
-          </article>
-          <article id="digital">
-            <h3>Digital governance</h3>
-            <p>How do public institutions organize digital services, and what determines who can use them?</p>
-          </article>
-          <article id="social">
-            <h3>Social policy</h3>
-            <p>How do local procedures and everyday interactions with public institutions affect people’s access to social protection?</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="shell section-inner split about">
-      <h2>About me</h2>
-      <div>
-        <p class="bio">I’m based in Indonesia. Sociology shapes how I think about inequality and how people interact with public institutions. My computer science training helps me understand the systems behind digital public services.</p>
-        <h3 class="label education-title" id="education">Education</h3>
-        <dl>
-          <div><dt>BA in Sociology</dt><dd>Cairo University</dd></div>
-          <div><dt>Associate degree in Computer Science</dt><dd>University of the People</dd></div>
-        </dl>
-      </div>
-    </section>
   </main>
   <footer class="shell site-footer">
     <p>Yasir Mohammed</p>
+    <a href="mailto:yassiresam567@gmail.com">yassiresam567@gmail.com</a>
     <a href="#top">Back to top</a>
   </footer>
 </body>
